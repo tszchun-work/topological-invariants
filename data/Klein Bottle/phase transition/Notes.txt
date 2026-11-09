@@ -1,0 +1,3 @@
+Filenames are named by the parameters being tuned.
+Images of wilson loop and wavefunction are attached.
+Gap closes for some value in between.

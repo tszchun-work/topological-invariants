@@ -1,0 +1,5 @@
+Parameters used: tx=1, Tx=1, ty=1, Ty=1, tz=1, Tz=1, txy=0.5, M=1
+
+Band gap between 1&2, 4&5 and 7&8.
+
+The invariants for 4-band and 7-band model with the parameters are computed.

@@ -1,0 +1,4 @@
+Mixing of 2nd & 3rd valence bands by tuning t21x
+
+Tune: t21x = 2.1 -> 2.7
+Result: v = 1 -> 1

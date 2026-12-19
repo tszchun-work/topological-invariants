@@ -1,0 +1,24 @@
+[
+  {
+    "nocc": 4,
+    "gap": 1.7871488144081886,
+    "k": [
+      0.5116025557302385,
+      -2.4205885765400423,
+      0.2711150067704119
+    ],
+    "seed": 12,
+    "meaning": "Numerical minimum search, not a proof of a positive global gap."
+  },
+  {
+    "nocc": 4,
+    "gap": 1.7836148601821562,
+    "k": [
+      -0.14803759521041673,
+      2.4869233483196957,
+      2.5784711574298416
+    ],
+    "seed": 37,
+    "meaning": "Numerical minimum search, not a proof of a positive global gap."
+  }
+]

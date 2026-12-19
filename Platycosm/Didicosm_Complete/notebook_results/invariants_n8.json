@@ -1,0 +1,164 @@
+{
+  "svd_gauge": [
+    {
+      "base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": 0.0,
+      "integer": 0,
+      "residual": 0.0,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": -1.766974823035287e-17,
+      "integer": 0,
+      "residual": 1.766974823035287e-17,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": 3.975693351829396e-17,
+      "integer": 0,
+      "residual": 3.975693351829396e-17,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": -8.393130409417613e-17,
+      "integer": 0,
+      "residual": 8.393130409417613e-17,
+      "mod4": 0
+    },
+    {
+      "base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": -4.969616689786745e-17,
+      "integer": 0,
+      "residual": 4.969616689786745e-17,
+      "mod4": 0
+    },
+    {
+      "base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": 0.0,
+      "integer": 0,
+      "residual": 0.0,
+      "mod4": 0
+    }
+  ],
+  "smooth_gauge_stress": [
+    {
+      "base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": 8.0,
+      "integer": 8,
+      "residual": 0.0,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": -4.0,
+      "integer": -4,
+      "residual": 0.0,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": 8.000000000000002,
+      "integer": 8,
+      "residual": 1.7763568394002505e-15,
+      "mod4": 0
+    },
+    {
+      "base": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": -4.0,
+      "integer": -4,
+      "residual": 0.0,
+      "mod4": 0
+    },
+    {
+      "base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 1,
+      "raw": 8.0,
+      "integer": 8,
+      "residual": 0.0,
+      "mod4": 0
+    },
+    {
+      "base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "invariant": 2,
+      "raw": -4.0,
+      "integer": -4,
+      "residual": 0.0,
+      "mod4": 0
+    }
+  ],
+  "phase_diagnostics": {
+    "y": {
+      "residual": 1.309563920263922e-16,
+      "max_increment": 0.19176166856043544,
+      "unitarity": 8.905561449896835e-15,
+      "path_order_error": 0.0
+    },
+    "z": {
+      "residual": 1.3205582460873444e-16,
+      "max_increment": 0.2059974717606922,
+      "unitarity": 9.143331764312651e-15,
+      "path_order_error": 0.0
+    }
+  }
+}

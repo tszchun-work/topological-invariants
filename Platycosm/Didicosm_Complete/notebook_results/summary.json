@@ -1,0 +1,48 @@
+{
+  "params": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.5,
+    1
+  ],
+  "nocc": 4,
+  "meshes": [
+    4,
+    8,
+    16,
+    24
+  ],
+  "stable_last_two_classes": true,
+  "decreasing_frame_steps": {
+    "x": true,
+    "y": true,
+    "z": true
+  },
+  "final_class": [
+    0,
+    0
+  ],
+  "final_stress_lift_valid": true,
+  "phase_value_convergence": [
+    {
+      "coarse_n": 4,
+      "fine_n": 8,
+      "max_phase_value_change_radians": 0.024734984627712286
+    },
+    {
+      "coarse_n": 8,
+      "fine_n": 16,
+      "max_phase_value_change_radians": 0.005938776074781105
+    },
+    {
+      "coarse_n": 16,
+      "fine_n": 24,
+      "max_phase_value_change_radians": 0.0010885351220121242
+    }
+  ],
+  "limitations": "Finite-mesh convergence and numerical gap searches are evidence, not an analytic proof. Refine further if any diagnostics fail."
+}

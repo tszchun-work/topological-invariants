@@ -1,0 +1,20 @@
+{
+  "hermiticity": 0.0,
+  "sy_covariance": 8.599750569898517e-16,
+  "sy_unitarity": 0.0,
+  "sy_wrong_units_residual": 7.751299373685159,
+  "sz_covariance": 3.0687174936894776e-15,
+  "sz_unitarity": 0.0,
+  "sz_wrong_units_residual": 7.75129937368516,
+  "representation_commutator": 0.0,
+  "Uy_square": 0.0,
+  "Uz_square": 0.0,
+  "sy_squared_translation": 0.0,
+  "sz_squared_translation": 8.881784197001252e-16,
+  "sy_sz_squared_translation": 8.881784197001252e-16,
+  "relator_yzz": 8.881784197001252e-16,
+  "relator_zyy": 8.881784197001252e-16,
+  "periodicity_0": 1.1749496091904413e-15,
+  "periodicity_1": 1.1102230246251565e-15,
+  "periodicity_2": 1.1749496091904413e-15
+}

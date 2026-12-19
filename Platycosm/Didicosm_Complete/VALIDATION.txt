@@ -1,0 +1,8 @@
+Executed the default four-resolution calculation.
+Compared the vectorized Hamiltonian to the supplied CZ_didicosm.py function at 20 independent random points: exact matrix agreement.
+Tested random occupied-frame rotations: output agrees up to the starting unitary to 3.3e-15.
+Tested a known multi-turn scalar lift: correct.
+Tested a discrete vortex: all-edge residual detects 2pi inconsistency.
+Two independent off-grid rank-four gap searches and the reference rank-two touching search are recorded.
+Visual inspection: both generated plots checked.
+See results/*.json and *.csv for numerical values.
